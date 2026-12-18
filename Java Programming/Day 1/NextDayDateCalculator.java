@@ -5,11 +5,14 @@ public class NextDayDateCalculator {
         int day = 28;
         int month = 2;
         int year = 2024;
+
         int daysInMonth = 31;
+
+        // Check leap year
         boolean leapYear = (year % 400 == 0) ||
                            (year % 4 == 0 && year % 100 != 0);
 
-       
+        // Find number of days in month
         switch (month) {
 
             case 1:
@@ -38,7 +41,7 @@ public class NextDayDateCalculator {
                 break;
         }
 
-       
+        // Calculate next date
         if (day < daysInMonth) {
             day++;
         } else {
@@ -52,7 +55,7 @@ public class NextDayDateCalculator {
             }
         }
 
-       
+        // Display next date
         System.out.printf("Next Date: %02d-%02d-%d%n",
                           day, month, year);
     }
