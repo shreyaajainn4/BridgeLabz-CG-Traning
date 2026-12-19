@@ -1,15 +1,77 @@
-# Capgemini Training - Java Programming
+<h1 align="center">☕ Capgemini Training: Java Programming</h1>
 
-Daily practice programs from the Capgemini training.
+<p align="center">
+  Daily practice programs from my Capgemini training at BridgeLabz.
+</p>
 
-## Day 1
-- AnnualTaxCalculator.java: calculates annual tax
-- ClockAngleCalculator.java: finds the smaller angle between the hour and minute hands
-- NextDayDateCalculator.java: finds the next date for a given date
-- FreightTariffCalculator.java: calculates freight tariff
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Editor-VS%20Code-blue?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-In%20Progress-green?style=for-the-badge" />
+</p>
 
-## Day 2
-- QuadraticRoots.java: finds the roots of a quadratic equation
-- LoanApproval.java: checks loan approval conditions
-- HotelBill.java: calculates the hotel bill
-- RectangleOverlap.java: checks if two rectangles overlap and finds the overlap area
+---
+
+## 👩‍💻 About
+
+I solve Java problems every day during the training and upload them here.
+Each day has its own folder inside `Java Programming/`.
+
+## 📁 Folder Structure
+
+```
+Java Programming/
+├── Day 1/
+├── Day 2/
+└── Day 3/   (coming soon)
+```
+
+## 📅 Daily Progress
+
+### Day 1
+
+| Program | Description |
+|---------|-------------|
+| `AnnualTaxCalculator.java` | Calculates annual tax |
+| `ClockAngleCalculator.java` | Finds the smaller angle between the hour and minute hands |
+| `NextDayDateCalculator.java` | Finds the next date for a given date |
+| `FreightTariffCalculator.java` | Calculates freight tariff |
+
+**Concepts:** if-else, switch, loops, operators
+
+### Day 2
+
+| Program | Description |
+|---------|-------------|
+| `QuadraticRoots.java` | Finds the roots of a quadratic equation |
+| `LoanApproval.java` | Checks loan approval conditions |
+| `HotelBill.java` | Calculates the hotel bill |
+| `RectangleOverlap.java` | Checks if two rectangles overlap and finds the overlap area |
+
+**Concepts:** conditionals, Math functions, logical operators
+
+### Day 3
+*Coming soon...*
+
+## ▶️ How to Run
+
+```bash
+cd "Java Programming/Day 1"
+javac ProgramName.java
+java ProgramName
+```
+
+## 🛠️ Tools Used
+
+- Java (JDK)
+- Visual Studio Code
+- Git and GitHub
+
+## 🙋 Author
+
+**Shreya Jain**
+GitHub: [@shreyaajainn4](https://github.com/shreyaajainn4)
+
+---
+
+<p align="center">⭐ Updated daily as the training progresses ⭐</p>
