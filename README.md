@@ -51,7 +51,13 @@ Java Programming/
 **Concepts:** conditionals, Math functions, logical operators
 
 ### Day 3
-*Coming soon...*
+
+| Program | Description |
+|---------|-------------|
+| `AccessRights.java` | Checks access rights |
+| `ExactChange.java` | Breaks change into currency denominations |
+| `SmartThermostat.java` | Smart thermostat logic |
+| `UniversityScore.java` | Calculates university score |
 
 ## ▶️ How to Run
 
