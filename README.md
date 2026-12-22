@@ -59,6 +59,16 @@ Java Programming/
 | `SmartThermostat.java` | Smart thermostat logic |
 | `UniversityScore.java` | Calculates university score |
 
+
+### Day 4
+
+| Program | Description |
+|---------|-------------|
+| `Parcel.java` | Calculates a parcel's priority score from fragile, perishable and express flags and the delivery distance |
+| `TrainArrival.java` | Calculates train arrival time |
+
+**Concepts:** boolean variables, if conditions, logical operators
+
 ## ▶️ How to Run
 
 ```bash
