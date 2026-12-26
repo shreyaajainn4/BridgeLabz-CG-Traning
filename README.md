@@ -69,6 +69,19 @@ Java Programming/
 
 **Concepts:** boolean variables, if conditions, logical operators
 
+
+### Day 5
+
+| Program | Description |
+|---------|-------------|
+| `SpiralMatrix.java` | Prints the elements of a matrix in spiral order |
+| `BestProfit.java` | Finds the best profit from the given values |
+| `StockProfit.java` | Calculates the maximum profit from buying and selling stock |
+| `GridZero.java` | Works on a grid with zero values |
+| `Main.java` | Finds the longest run of consecutive numbers in an array |
+
+**Concepts:** arrays, nested loops, sorting, Math functions
+
 ## ▶️ How to Run
 
 ```bash
